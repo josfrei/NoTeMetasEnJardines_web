@@ -1,0 +1,660 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    background-image:  url('../img/logoJardineriaTenue.png');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+h1{
+    font-size: 150px;
+    color: navy;
+    margin-bottom: 50px;
+}
+#encabezado{
+    margin-top: 50px;
+}
+.sup {
+    background-image: radial-gradient(circle, white, #858585);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.inferior{
+    position: absolute;
+    margin-top: 500px;
+    margin-left: 10px;
+}
+.derecha{
+    position: absolute;
+    margin-top: 500px;
+    margin-left: 450px;
+    width: 50%;
+}
+.dInf{
+    position: absolute;
+    margin-top: 450px;
+    margin-left: 750px;
+    width: 50%;
+}
+#textoIntroducido {
+    width: 300;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    transition: border-color 0.3s ease;
+}
+
+#textoIntroducido:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+.button-group {
+    display: flex;
+    flex-direction: row;
+}
+
+.inicio {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    background-color: #0e9254;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px 0;
+    margin-right: 15px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+/* ESTILO BOTONES CLIENTES*/
+.subClientes{
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    background-color: #ff8800;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px 0;
+    margin-right: 15px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.subClientes:hover{
+    background-color: #b16005;
+    transform: translateY(-2px);
+}
+/* ESTILO BOTONES EMPLEADOS*/
+
+.subEmpleados{
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    background-color: #03ac0b;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px 0;
+    margin-right: 15px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.subEmpleados:hover{
+    background-color: #037209;
+    transform: translateY(-2px);
+}
+/* ESTILO BOTONES PROVEEDOR*/
+.subProveedor{
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    background-color: #a03300;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px 0;
+    margin-right: 15px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.subProveedor:hover{
+    background-color: #3a1301;
+    transform: translateY(-2px);
+}
+/* ESTILO COLORES ACEPTAR Y RESET*/
+.btnAceptar{
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    background-color: #03ac0b;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px 0;
+    margin-right: 15px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.btnAceptar:hover{
+    background-color: #014b05;
+    transform: translateY(-2px);
+}
+.btnResetear{
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    background-color: #f73920;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px 0;
+    margin-right: 15px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btnResetear:hover{
+    background-color: #8f0303;
+    transform: translateY(-2px);
+}
+button:hover {
+    background-color: #adadad;
+    transform: translateY(-2px);
+}
+
+.cajaIntroducir{
+    padding: 10px 15px;
+    font-size: 16px;
+    border-radius: 5px;
+    margin: 10px 0;
+    margin-right: 15px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+button:active {
+    transform: translateY(0);
+}
+img{
+    max-width: 100px;
+    height: 100px;
+    display: block;
+}
+img:hover{
+transform: scale(1.10);
+transition: transform 0.5s ease;
+}
+.peke{
+    width: 30px;
+}
+.pekePlus{
+    width: 30px;
+}
+.pekePlus:hover{
+    transform: scale(2.10);
+}
+td{
+    border-style: solid;
+}
+#logoImg{
+    width: 100px;
+    height: 100px;
+}
+/*TABLA VER CLIENTES*/
+.clientes {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 16px;
+    text-align: left;
+}
+
+table.clientes, table.clientes th, table.clientes td {
+    border: 1px solid #dddddd;
+}
+
+table.clientes th, table.clientes td {
+    padding: 12px 15px;
+}
+
+table.clientes th {
+    background-color: #e08a1a;
+    color: white;
+    font-weight: bold;
+}
+
+table.clientes tr:nth-child(even) {
+    background-color: #ebeaea;
+}
+
+table.clientes tr:hover {
+    background-color: #e7ded1;
+}
+
+table.clientes td {
+    color: #333;
+}
+
+/*TABLA VER EMPLEADOS*/
+.empleados {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 16px;
+    text-align: left;
+}
+
+table.empleados, table.empleados th, table.empleados td {
+    border: 1px solid #dddddd;
+}
+
+table.empleados th, table.empleados td {
+    padding: 12px 15px;
+}
+
+table.empleados th {
+    background-color: #34742e;
+    color: white;
+    font-weight: bold;
+}
+
+table.empleados tr:nth-child(even) {
+    background-color: #eaebea;
+}
+
+table.empleados tr:hover {
+    background-color: #d1e7dd;
+}
+
+table.empleados td {
+    color: #333;
+}
+
+
+/*TABLA VER PROVEEDOR*/
+.proveedor {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 16px;
+    text-align: left;
+}
+
+table.proveedor, table.proveedor th, table.proveedor td {
+    border: 1px solid #dddddd;
+}
+
+table.proveedor th, table.proveedor td {
+    padding: 12px 15px;
+}
+
+table.proveedor th {
+    background-color: #74442e;
+    color: white;
+    font-weight: bold;
+}
+
+table.proveedor tr:nth-child(even) {
+    background-color: #ebeaea;
+}
+
+table.proveedor tr:hover {
+    background-color: #e7dad1;
+}
+
+table.proveedor td {
+    color: #333;
+}
+/****************************************************************************************/
+
+nav {
+    font-family: 'Arial', sans-serif;
+    /* background: linear-gradient(to bottom, white, #757575); */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 92vh;
+}
+
+h1 {
+    font-size: 150px;
+    color: navy;
+    margin-bottom: 50px;
+}
+
+.inferior {
+    position: absolute;
+    margin-top: 275px;
+    margin-left: 10px;
+}
+
+#texto {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+    background-color: #fffefe;
+    padding: 20px;
+    border-top-right-radius: 45px;
+    border-bottom-left-radius: 45px;
+    border-color: #3a1301;
+    border-style:inset;
+    margin-bottom: 20px;
+}
+.carousel-inner img {
+    max-width: 500px;
+    height: auto;
+}
+.carousel-inner{
+    left: -175px;
+}
+.carousel-control-prev,
+.carousel-control-next {
+    width: 8%; 
+}
+
+.carousel-control-prev {
+    left: -75px; 
+}
+
+.carousel-control-next {
+    right: -75px; 
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 40px;
+    height: 40px;
+    background-color: rgba(0, 0, 0, 0.5); 
+    border-radius: 50%;
+    padding: 5px;
+}
+
+.seccion {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.seccion img {
+    width: 25%;
+    max-width: 200px;
+    height: 200px;
+}
+
+.texto-izquierda, .texto-derecha {
+    width: 75%;
+}
+
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+.cajaIntroducir {
+    padding: 10px 15px;
+    font-size: 16px;
+    border-radius: 5px;
+    margin: 10px 0;
+    margin-right: 15px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+img {
+    max-width: 500px;
+    height: 100px;
+    display: block;
+}
+
+.ampliar:hover {
+    transform: scale(1.70);
+    transition: transform 0.5s ease;
+}
+
+.peke {
+    width: 30px;
+}
+
+.pekePlus {
+    width: 30px;
+}
+
+.pekePlus:hover {
+    transform: scale(2.10);
+}
+
+td {
+    border-style: solid;
+}
+
+#logoImg {
+    width: 100px;
+    height: 100px;
+}
+
+/*TABLA VER CLIENTES*/
+.clientes {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 16px;
+    text-align: left;
+}
+
+table.clientes,
+table.clientes th,
+table.clientes td {
+    border: 1px solid #dddddd;
+}
+
+table.clientes th,
+table.clientes td {
+    padding: 12px 15px;
+}
+
+table.clientes th {
+    background-color: #e08a1a;
+    color: white;
+    font-weight: bold;
+}
+
+table.clientes tr:nth-child(even) {
+    background-color: #ebeaea;
+}
+
+table.clientes tr:hover {
+    background-color: #e7ded1;
+}
+
+table.clientes td {
+    color: #333;
+}
+
+/*TABLA VER EMPLEADOS*/
+.empleados {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 16px;
+    text-align: left;
+}
+
+table.empleados,
+table.empleados th,
+table.empleados td {
+    border: 1px solid #dddddd;
+}
+
+table.empleados th,
+table.empleados td {
+    padding: 12px 15px;
+}
+
+table.empleados th {
+    background-color: #34742e;
+    color: white;
+    font-weight: bold;
+}
+
+table.empleados tr:nth-child(even) {
+    background-color: #eaebea;
+}
+
+table.empleados tr:hover {
+    background-color: #d1e7dd;
+}
+
+table.empleados td {
+    color: #333;
+}
+
+
+/*TABLA VER PROVEEDOR*/
+.proveedor {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 16px;
+    text-align: left;
+}
+
+table.proveedor,
+table.proveedor th,
+table.proveedor td {
+    border: 1px solid #dddddd;
+}
+
+table.proveedor th,
+table.proveedor td {
+    padding: 12px 15px;
+}
+
+table.proveedor th {
+    background-color: #74442e;
+    color: white;
+    font-weight: bold;
+}
+
+table.proveedor tr:nth-child(even) {
+    background-color: #ebeaea;
+}
+
+table.proveedor tr:hover {
+    background-color: #e7dad1;
+}
+
+table.proveedor td {
+    color: #333;
+}
+
+
+
+
+/******    css de los modelos    ********/
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.modelo-container {
+    display: inline-block;
+    text-align: center;
+    margin: 15px;
+    padding: 20px;
+    vertical-align: top;
+    width: 200px;
+}
+
+.modelo-img {
+    margin: auto;
+    width: 150px;
+    height: 100px;
+    margin-bottom: 10px;
+}
+
+.modelo-info {
+    font-size: 14px;
+    color: #333;
+}
+
+/****** css de los botones seleccionar  *******/
+
+.botonSeleccionar {
+    background-color: rgb(214, 208, 208);
+    padding: 3px;
+    border-radius: 5px;
+}
+
+/********** Logo index ************/
+#encabezado {
+    margin-top: 5px;
+    margin-left: 150px;
+    width: 100%;
+}
+
+#logoImgIndex {
+    width: 150px;
+    height: 150px;
+}
+
+/********** Carrusel ************/
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#carouselExampleIndicators {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+.carousel-inner {
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    height: 100%;
+    margin-left: 35%;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: auto;
+}
+
+.modelo-container {
+    background-color: white;
+}
+
+#superior {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+#resultadosElegidos {
+    margin-top: 30px;
+    width: 100%;
+    padding: 20px;
+}
+.peke {
+    margin: 2px;
+}
